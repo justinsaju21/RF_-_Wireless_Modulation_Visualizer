@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RF & Wireless Modulation Visualizer
 
-## Getting Started
+An interactive web-based tool for visualizing RF/wireless modulation techniques, constellation diagrams, and signal processing concepts.
 
-First, run the development server:
+![Signal Visualizer](https://img.shields.io/badge/5G-Communications-cyan) ![Next.js](https://img.shields.io/badge/Next.js-15-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Features
+
+- **6 Modulation Types:** BPSK, QPSK, 16-QAM, 64-QAM, AM, FM
+- **Real-time Constellation Diagrams:** Watch I/Q signal space with live noise simulation
+- **Waveform Visualization:** Time-domain view of modulated signals
+- **SNR Simulation:** Drag the slider to simulate moving away from a cell tower
+- **Interactive Theory Section:** Learn the fundamentals of signal processing
+- **Premium Dark UI:** Glassmorphism design with smooth animations
+
+## 📡 Modulation Types Covered
+
+| Modulation | Type | Bits/Symbol | Use Case |
+|------------|------|-------------|----------|
+| BPSK | Phase | 1 | Satellite, Control Channels |
+| QPSK | Phase | 2 | 4G LTE, Satellite |
+| 16-QAM | Amplitude + Phase | 4 | WiFi, 5G |
+| 64-QAM | Amplitude + Phase | 6 | 5G NR, Cable |
+| AM | Amplitude | Analog | AM Radio |
+| FM | Frequency | Analog | FM Radio |
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 15 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Visualization:** HTML5 Canvas (no external charting libraries)
+- **DSP:** Custom signal processing library (`src/lib/dsp.ts`)
+
+## 📂 Project Structure
+
+```
+signal-viz/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx          # Main page
+│   │   ├── layout.tsx        # Root layout
+│   │   └── globals.css       # Global styles
+│   ├── components/
+│   │   ├── ConstellationDiagram.tsx
+│   │   ├── WaveformView.tsx
+│   │   ├── ControlPanel.tsx
+│   │   └── TheorySection.tsx
+│   └── lib/
+│       └── dsp.ts            # DSP math library
+├── CONCEPTS.md               # Detailed theory documentation
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Clone the repository
+git clone https://github.com/justinsaju21/RF_-_Wireless_Modulation_Visualizer.git
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Navigate to project
+cd RF_-_Wireless_Modulation_Visualizer
 
-## Learn More
+# Install dependencies
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# Run development server
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open [http://localhost:3000](http://localhost:3000) to view the visualizer.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📖 Learn More
 
-## Deploy on Vercel
+Check out `CONCEPTS.md` for a deep dive into:
+- Modulation theory and math
+- I/Q signal representation
+- SNR and AWGN channel modeling
+- 5G adaptive modulation techniques
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👨‍💻 Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Justin Jacob Saju**
+- Portfolio: [justinjacobsaju.dev](https://justinjacobsaju.dev)
+- GitHub: [@justinsaju21](https://github.com/justinsaju21)
+- LinkedIn: [Justin Jacob Saju](https://linkedin.com/in/justinjacobsaju)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+*Built as a 5G & Communications portfolio project to demonstrate signal processing knowledge.*
